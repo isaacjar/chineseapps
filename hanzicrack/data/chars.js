@@ -1088,7 +1088,7 @@ export const data = {
 "育": {"p":"yù","en":"educate, raise","es":"educar, criar","r":"月","s":8,"c":["亠","厶","月"]},
 "议": {"p":"yì","en":"discuss, proposal","es":"discutir, propuesta","r":"讠","s":5,"c":["讠","义"]},
 "参": {"p":"cān","en":"participate","es":"participar","r":"厶","s":8,"c":["厶","大","彡"]},
-"条": {"p":"tiáo","en":"strip, item, measure word","es":"tira, artículo (medida)","r":"木","s":7,"c":["夂","木"]},
+"条": {"p":"tiáo","en":"strip, item, measure word for long thin objects","es":"tira, varilla, (clasif. artículo, objeto fino y alargado)","r":"木","s":7,"c":["夂","木"]},
 "需": {"p":"xū","en":"need","es":"necesitar","r":"雨","s":9,"c":["雨","而"]},
 "举": {"p":"jǔ","en":"lift, raise","es":"levantar, alzar","r":"丶","s":9,"c":["𭕄","一","八","𰀁"]},
 "注": {"p":"zhù","en":"pour, note, focus","es":"verter, anotar, enfocar","r":"氵","s":8,"c":["氵","主"]},
